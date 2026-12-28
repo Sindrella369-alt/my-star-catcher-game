@@ -1,0 +1,6 @@
+{
+  "name": "Star Catcher",
+  "description": "A single-screen Canvas arcade game: catch falling stars with keyboard or touch to reach 30 points before losing 3 lives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
