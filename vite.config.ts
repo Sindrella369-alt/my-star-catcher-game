@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/my-star-catcher-game/',
+    base: process.env.NETLIFY ? '/' : '/my-star-catcher-game/',
     plugins: [
       react(),
       tailwindcss(),
