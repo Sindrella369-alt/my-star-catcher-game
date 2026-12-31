@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050b18" />
+      <stop offset="60%" stop-color="#0c1b36" />
+      <stop offset="100%" stop-color="#173057" />
+    </linearGradient>
+    <radialGradient id="starGlow" cx="50%" cy="42%" r="34%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="starFill" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="48%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </radialGradient>
+    <linearGradient id="bowlFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="30%" stop-color="#f59e0b" />
+      <stop offset="78%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)" />
+  <circle cx="256" cy="212" r="168" fill="url(#starGlow)" />
+  <circle cx="110" cy="116" r="5" fill="#f1f5f9" opacity="0.7" />
+  <circle cx="404" cy="128" r="4" fill="#f1f5f9" opacity="0.65" />
+  <circle cx="148" cy="240" r="3.5" fill="#bae6fd" opacity="0.6" />
+  <circle cx="386" cy="260" r="4.5" fill="#fef08a" opacity="0.65" />
+  <circle cx="96" cy="306" r="3" fill="#f1f5f9" opacity="0.45" />
+  <polygon
+    points="256,102 282,174 358,176 298,222 320,296 256,252 192,296 214,222 154,176 230,174"
+    fill="url(#starFill)"
+    stroke="#fef9c3"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M126 334 Q256 382 386 334 Q366 408 256 410 Q146 408 126 334 Z"
+    fill="url(#bowlFill)"
+  />
+  <path
+    d="M126 334 Q256 382 386 334"
+    fill="none"
+    stroke="#fffbeb"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  <path
+    d="M188 378 Q256 394 324 378"
+    fill="none"
+    stroke="#fef3c7"
+    stroke-opacity="0.45"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+</svg>
