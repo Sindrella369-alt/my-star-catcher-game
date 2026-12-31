@@ -1,0 +1,11 @@
+{
+  "name": "Star Catcher Game",
+  "short_name": "Star Catcher",
+  "description": "Catch stars and enjoy the game!",
+  "start_url": "/my-star-catcher-game/",
+  "scope": "/my-star-catcher-game/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": []
+}
